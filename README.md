@@ -20,4 +20,4 @@ I created this project because I needed to make boxes of different dimensions fo
 The standalone executable is currently available for **Windows only**.
 Support for macOS and Linux is planned for future updates.
 
-Simply download the latest version in the **[Releases](../../releases)** section.
+Simply download the latest version in the **[Releases](releases/latest)** section.
